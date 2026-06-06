@@ -1,0 +1,28 @@
+{
+  "configurations" : [
+    {
+      "id" : "BBEEFF001122334455667788",
+      "name" : "KitchenVision Test Configuration",
+      "options" : {
+        "language" : "en",
+        "region" : "GB"
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "codeCoverage" : true,
+    "parallelizable" : false,
+    "testExecutionOrdering" : "alphabetical"
+  },
+  "testTargets" : [
+    {
+      "parallelizable" : false,
+      "target" : {
+        "containerPath" : "container:LittleStarsKitchenApp.xcodeproj",
+        "identifier" : "KitchenVisionTests",
+        "name" : "KitchenVisionTests"
+      }
+    }
+  ],
+  "version" : 1
+}

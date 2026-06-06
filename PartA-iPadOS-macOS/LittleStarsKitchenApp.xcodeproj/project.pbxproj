@@ -1,0 +1,1100 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		88F7D1362F923A3800CEF12D /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 88F7D1352F923A3800CEF12D /* README.md */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		88CFF4D82F90F808007541CB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 88CFF4C02F90F805007541CB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 88CFF4C72F90F806007541CB;
+			remoteInfo = LittleStarsKitchenApp;
+		};
+		88CFF4E22F90F808007541CB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 88CFF4C02F90F805007541CB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 88CFF4C72F90F806007541CB;
+			remoteInfo = LittleStarsKitchenApp;
+		};
+		CCDD2233445566778899EE0A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 88CFF4C02F90F805007541CB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BBCC1122334455667788DD02;
+			remoteInfo = KitchenVision;
+		};
+		DDEE0011223344556677FF0A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 88CFF4C02F90F805007541CB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AABB0011223344556677CC02;
+			remoteInfo = KitchenMac;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		88CFF4C82F90F806007541CB /* LittleStarsKitchenApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LittleStarsKitchenApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		88CFF4D72F90F808007541CB /* LittleStarsKitchenAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LittleStarsKitchenAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		88CFF4E12F90F808007541CB /* LittleStarsKitchenAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LittleStarsKitchenAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		88F7D1352F923A3800CEF12D /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		AABB0011223344556677CC01 /* KitchenMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KitchenMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BBCC1122334455667788DD01 /* KitchenVision.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KitchenVision.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CCDD2233445566778899EE01 /* KitchenVisionTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = KitchenVisionTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DDEE0011223344556677FF01 /* KitchenMacTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = KitchenMacTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		885BAF552FCF541F00D93FB6 /* Exceptions for "LittleStarsKitchenAppTests" folder in "LittleStarsKitchenApp" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				LittleStarsKitchenAppTests.swift,
+			);
+			target = 88CFF4C72F90F806007541CB /* LittleStarsKitchenApp */;
+		};
+		AABB0011223344556677CC10 /* Exceptions for "LittleStarsKitchenAppTests" folder in "KitchenMac" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				LittleStarsKitchenAppTests.swift,
+				NutritionalLogTests.swift,
+			);
+			target = AABB0011223344556677CC02 /* KitchenMac */;
+		};
+		AABB0011223344556677CC11 /* Exceptions for "LittleStarsKitchenAppUITests" folder in "KitchenMac" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				LittleStarsKitchenAppUITests.swift,
+			);
+			target = AABB0011223344556677CC02 /* KitchenMac */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		88CFF4CA2F90F806007541CB /* LittleStarsKitchenApp */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = LittleStarsKitchenApp;
+			sourceTree = "<group>";
+		};
+		88CFF4DA2F90F808007541CB /* LittleStarsKitchenAppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				885BAF552FCF541F00D93FB6 /* Exceptions for "LittleStarsKitchenAppTests" folder in "LittleStarsKitchenApp" target */,
+				AABB0011223344556677CC10 /* Exceptions for "LittleStarsKitchenAppTests" folder in "KitchenMac" target */,
+			);
+			path = LittleStarsKitchenAppTests;
+			sourceTree = "<group>";
+		};
+		88CFF4E42F90F808007541CB /* LittleStarsKitchenAppUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				AABB0011223344556677CC11 /* Exceptions for "LittleStarsKitchenAppUITests" folder in "KitchenMac" target */,
+			);
+			path = LittleStarsKitchenAppUITests;
+			sourceTree = "<group>";
+		};
+		BBCC1122334455667788DD09 /* KitchenVision */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = KitchenVision;
+			sourceTree = "<group>";
+		};
+		DDEE0011223344556677FF09 /* KitchenMacTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = KitchenMacTests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		88CFF4C52F90F806007541CB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		88CFF4D42F90F808007541CB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		88CFF4DE2F90F808007541CB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AABB0011223344556677CC04 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BBCC1122334455667788DD04 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CCDD2233445566778899EE04 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DDEE0011223344556677FF04 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		88CFF4BF2F90F805007541CB = {
+			isa = PBXGroup;
+			children = (
+				88CFF4CA2F90F806007541CB /* LittleStarsKitchenApp */,
+				88CFF4DA2F90F808007541CB /* LittleStarsKitchenAppTests */,
+				88CFF4E42F90F808007541CB /* LittleStarsKitchenAppUITests */,
+				BBCC1122334455667788DD09 /* KitchenVision */,
+				DDEE0011223344556677FF09 /* KitchenMacTests */,
+				88CFF4C92F90F806007541CB /* Products */,
+				88F7D1352F923A3800CEF12D /* README.md */,
+			);
+			sourceTree = "<group>";
+		};
+		88CFF4C92F90F806007541CB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				88CFF4C82F90F806007541CB /* LittleStarsKitchenApp.app */,
+				88CFF4D72F90F808007541CB /* LittleStarsKitchenAppTests.xctest */,
+				88CFF4E12F90F808007541CB /* LittleStarsKitchenAppUITests.xctest */,
+				AABB0011223344556677CC01 /* KitchenMac.app */,
+				BBCC1122334455667788DD01 /* KitchenVision.app */,
+				CCDD2233445566778899EE01 /* KitchenVisionTests.xctest */,
+				DDEE0011223344556677FF01 /* KitchenMacTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		88CFF4C72F90F806007541CB /* LittleStarsKitchenApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 88CFF4EB2F90F808007541CB /* Build configuration list for PBXNativeTarget "LittleStarsKitchenApp" */;
+			buildPhases = (
+				88CFF4C42F90F806007541CB /* Sources */,
+				88CFF4C52F90F806007541CB /* Frameworks */,
+				88CFF4C62F90F806007541CB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				88CFF4CA2F90F806007541CB /* LittleStarsKitchenApp */,
+			);
+			name = LittleStarsKitchenApp;
+			packageProductDependencies = (
+			);
+			productName = LittleStarsKitchenApp;
+			productReference = 88CFF4C82F90F806007541CB /* LittleStarsKitchenApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		88CFF4D62F90F808007541CB /* LittleStarsKitchenAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 88CFF4EE2F90F808007541CB /* Build configuration list for PBXNativeTarget "LittleStarsKitchenAppTests" */;
+			buildPhases = (
+				88CFF4D32F90F808007541CB /* Sources */,
+				88CFF4D42F90F808007541CB /* Frameworks */,
+				88CFF4D52F90F808007541CB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				88CFF4D92F90F808007541CB /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				88CFF4DA2F90F808007541CB /* LittleStarsKitchenAppTests */,
+			);
+			name = LittleStarsKitchenAppTests;
+			packageProductDependencies = (
+			);
+			productName = LittleStarsKitchenAppTests;
+			productReference = 88CFF4D72F90F808007541CB /* LittleStarsKitchenAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		88CFF4E02F90F808007541CB /* LittleStarsKitchenAppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 88CFF4F12F90F808007541CB /* Build configuration list for PBXNativeTarget "LittleStarsKitchenAppUITests" */;
+			buildPhases = (
+				88CFF4DD2F90F808007541CB /* Sources */,
+				88CFF4DE2F90F808007541CB /* Frameworks */,
+				88CFF4DF2F90F808007541CB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				88CFF4E32F90F808007541CB /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				88CFF4E42F90F808007541CB /* LittleStarsKitchenAppUITests */,
+			);
+			name = LittleStarsKitchenAppUITests;
+			packageProductDependencies = (
+			);
+			productName = LittleStarsKitchenAppUITests;
+			productReference = 88CFF4E12F90F808007541CB /* LittleStarsKitchenAppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		AABB0011223344556677CC02 /* KitchenMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AABB0011223344556677CC06 /* Build configuration list for PBXNativeTarget "KitchenMac" */;
+			buildPhases = (
+				AABB0011223344556677CC03 /* Sources */,
+				AABB0011223344556677CC04 /* Frameworks */,
+				AABB0011223344556677CC05 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				88CFF4CA2F90F806007541CB /* LittleStarsKitchenApp */,
+			);
+			name = KitchenMac;
+			packageProductDependencies = (
+			);
+			productName = KitchenMac;
+			productReference = AABB0011223344556677CC01 /* KitchenMac.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BBCC1122334455667788DD02 /* KitchenVision */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BBCC1122334455667788DD06 /* Build configuration list for PBXNativeTarget "KitchenVision" */;
+			buildPhases = (
+				BBCC1122334455667788DD03 /* Sources */,
+				BBCC1122334455667788DD04 /* Frameworks */,
+				BBCC1122334455667788DD05 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				BBCC1122334455667788DD09 /* KitchenVision */,
+			);
+			name = KitchenVision;
+			packageProductDependencies = (
+			);
+			productName = KitchenVision;
+			productReference = BBCC1122334455667788DD01 /* KitchenVision.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CCDD2233445566778899EE02 /* KitchenVisionTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CCDD2233445566778899EE06 /* Build configuration list for PBXNativeTarget "KitchenVisionTests" */;
+			buildPhases = (
+				CCDD2233445566778899EE03 /* Sources */,
+				CCDD2233445566778899EE04 /* Frameworks */,
+				CCDD2233445566778899EE05 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CCDD2233445566778899EE0B /* PBXTargetDependency */,
+			);
+			name = KitchenVisionTests;
+			packageProductDependencies = (
+			);
+			productName = KitchenVisionTests;
+			productReference = CCDD2233445566778899EE01 /* KitchenVisionTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		DDEE0011223344556677FF02 /* KitchenMacTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DDEE0011223344556677FF06 /* Build configuration list for PBXNativeTarget "KitchenMacTests" */;
+			buildPhases = (
+				DDEE0011223344556677FF03 /* Sources */,
+				DDEE0011223344556677FF04 /* Frameworks */,
+				DDEE0011223344556677FF05 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DDEE0011223344556677FF0B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				DDEE0011223344556677FF09 /* KitchenMacTests */,
+			);
+			name = KitchenMacTests;
+			packageProductDependencies = (
+			);
+			productName = KitchenMacTests;
+			productReference = DDEE0011223344556677FF01 /* KitchenMacTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		88CFF4C02F90F805007541CB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					88CFF4C72F90F806007541CB = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					88CFF4D62F90F808007541CB = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = 88CFF4C72F90F806007541CB;
+					};
+					88CFF4E02F90F808007541CB = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = 88CFF4C72F90F806007541CB;
+					};
+					AABB0011223344556677CC02 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					BBCC1122334455667788DD02 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					CCDD2233445566778899EE02 = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = BBCC1122334455667788DD02;
+					};
+					DDEE0011223344556677FF02 = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = AABB0011223344556677CC02;
+					};
+				};
+			};
+			buildConfigurationList = 88CFF4C32F90F805007541CB /* Build configuration list for PBXProject "LittleStarsKitchenApp" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 88CFF4BF2F90F805007541CB;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 88CFF4C92F90F806007541CB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				88CFF4C72F90F806007541CB /* LittleStarsKitchenApp */,
+				88CFF4D62F90F808007541CB /* LittleStarsKitchenAppTests */,
+				88CFF4E02F90F808007541CB /* LittleStarsKitchenAppUITests */,
+				AABB0011223344556677CC02 /* KitchenMac */,
+				BBCC1122334455667788DD02 /* KitchenVision */,
+				CCDD2233445566778899EE02 /* KitchenVisionTests */,
+				DDEE0011223344556677FF02 /* KitchenMacTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		88CFF4C62F90F806007541CB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				88F7D1362F923A3800CEF12D /* README.md in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		88CFF4D52F90F808007541CB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		88CFF4DF2F90F808007541CB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AABB0011223344556677CC05 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BBCC1122334455667788DD05 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CCDD2233445566778899EE05 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DDEE0011223344556677FF05 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		88CFF4C42F90F806007541CB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		88CFF4D32F90F808007541CB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		88CFF4DD2F90F808007541CB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AABB0011223344556677CC03 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BBCC1122334455667788DD03 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CCDD2233445566778899EE03 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DDEE0011223344556677FF03 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		88CFF4D92F90F808007541CB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 88CFF4C72F90F806007541CB /* LittleStarsKitchenApp */;
+			targetProxy = 88CFF4D82F90F808007541CB /* PBXContainerItemProxy */;
+		};
+		88CFF4E32F90F808007541CB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 88CFF4C72F90F806007541CB /* LittleStarsKitchenApp */;
+			targetProxy = 88CFF4E22F90F808007541CB /* PBXContainerItemProxy */;
+		};
+		CCDD2233445566778899EE0B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BBCC1122334455667788DD02 /* KitchenVision */;
+			targetProxy = CCDD2233445566778899EE0A /* PBXContainerItemProxy */;
+		};
+		DDEE0011223344556677FF0B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AABB0011223344556677CC02 /* KitchenMac */;
+			targetProxy = DDEE0011223344556677FF0A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		88CFF4E92F90F808007541CB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = J38UMXJ4MU;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		88CFF4EA2F90F808007541CB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = J38UMXJ4MU;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		88CFF4EC2F90F808007541CB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J38UMXJ4MU;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = SLIIT.Y4S2.MADD.Assignment01.OurMontessori.LittleStarsKitchenApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		88CFF4ED2F90F808007541CB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J38UMXJ4MU;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = SLIIT.Y4S2.MADD.Assignment01.OurMontessori.LittleStarsKitchenApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		88CFF4EF2F90F808007541CB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J38UMXJ4MU;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = SLIIT.Y4S2.MADD.Assignment01.OurMontessori.LittleStarsKitchenAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LittleStarsKitchenApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LittleStarsKitchenApp";
+			};
+			name = Debug;
+		};
+		88CFF4F02F90F808007541CB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J38UMXJ4MU;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = SLIIT.Y4S2.MADD.Assignment01.OurMontessori.LittleStarsKitchenAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LittleStarsKitchenApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LittleStarsKitchenApp";
+			};
+			name = Release;
+		};
+		88CFF4F22F90F808007541CB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J38UMXJ4MU;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = SLIIT.Y4S2.MADD.Assignment01.OurMontessori.LittleStarsKitchenAppUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = LittleStarsKitchenApp;
+			};
+			name = Debug;
+		};
+		88CFF4F32F90F808007541CB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J38UMXJ4MU;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = SLIIT.Y4S2.MADD.Assignment01.OurMontessori.LittleStarsKitchenAppUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = LittleStarsKitchenApp;
+			};
+			name = Release;
+		};
+		AABB0011223344556677CC07 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J38UMXJ4MU;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_TESTABILITY = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = SLIIT.Y4S2.MADD.Assignment01.OurMontessori.KitchenMac;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		AABB0011223344556677CC08 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J38UMXJ4MU;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = SLIIT.Y4S2.MADD.Assignment01.OurMontessori.KitchenMac;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		BBCC1122334455667788DD07 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J38UMXJ4MU;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "KitchenVision-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = SLIIT.Y4S2.MADD.Assignment01.OurMontessori.KitchenVision;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = xros;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				XROS_DEPLOYMENT_TARGET = 2.0;
+			};
+			name = Debug;
+		};
+		BBCC1122334455667788DD08 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J38UMXJ4MU;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "KitchenVision-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = SLIIT.Y4S2.MADD.Assignment01.OurMontessori.KitchenVision;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = xros;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				VALIDATE_PRODUCT = YES;
+				XROS_DEPLOYMENT_TARGET = 2.0;
+			};
+			name = Release;
+		};
+		CCDD2233445566778899EE07 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J38UMXJ4MU;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = SLIIT.Y4S2.MADD.Assignment01.OurMontessori.KitchenVisionTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = xros;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				XROS_DEPLOYMENT_TARGET = 2.0;
+			};
+			name = Debug;
+		};
+		CCDD2233445566778899EE08 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J38UMXJ4MU;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = SLIIT.Y4S2.MADD.Assignment01.OurMontessori.KitchenVisionTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = xros;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				XROS_DEPLOYMENT_TARGET = 2.0;
+			};
+			name = Release;
+		};
+		DDEE0011223344556677FF07 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J38UMXJ4MU;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = SLIIT.Y4S2.MADD.Assignment01.OurMontessori.KitchenMacTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/KitchenMac.app/Contents/MacOS/KitchenMac";
+			};
+			name = Debug;
+		};
+		DDEE0011223344556677FF08 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J38UMXJ4MU;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = SLIIT.Y4S2.MADD.Assignment01.OurMontessori.KitchenMacTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/KitchenMac.app/Contents/MacOS/KitchenMac";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		88CFF4C32F90F805007541CB /* Build configuration list for PBXProject "LittleStarsKitchenApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				88CFF4E92F90F808007541CB /* Debug */,
+				88CFF4EA2F90F808007541CB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		88CFF4EB2F90F808007541CB /* Build configuration list for PBXNativeTarget "LittleStarsKitchenApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				88CFF4EC2F90F808007541CB /* Debug */,
+				88CFF4ED2F90F808007541CB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		88CFF4EE2F90F808007541CB /* Build configuration list for PBXNativeTarget "LittleStarsKitchenAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				88CFF4EF2F90F808007541CB /* Debug */,
+				88CFF4F02F90F808007541CB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		88CFF4F12F90F808007541CB /* Build configuration list for PBXNativeTarget "LittleStarsKitchenAppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				88CFF4F22F90F808007541CB /* Debug */,
+				88CFF4F32F90F808007541CB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AABB0011223344556677CC06 /* Build configuration list for PBXNativeTarget "KitchenMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AABB0011223344556677CC07 /* Debug */,
+				AABB0011223344556677CC08 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BBCC1122334455667788DD06 /* Build configuration list for PBXNativeTarget "KitchenVision" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BBCC1122334455667788DD07 /* Debug */,
+				BBCC1122334455667788DD08 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CCDD2233445566778899EE06 /* Build configuration list for PBXNativeTarget "KitchenVisionTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CCDD2233445566778899EE07 /* Debug */,
+				CCDD2233445566778899EE08 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DDEE0011223344556677FF06 /* Build configuration list for PBXNativeTarget "KitchenMacTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DDEE0011223344556677FF07 /* Debug */,
+				DDEE0011223344556677FF08 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 88CFF4C02F90F805007541CB /* Project object */;
+}
